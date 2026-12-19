@@ -38,4 +38,4 @@ All random seeds are fixed (seed 2026), so the results should match the paper. S
 
 ## Licence
 
-[Choose a licence, for example MIT, and add a LICENSE file.]
+MIT
