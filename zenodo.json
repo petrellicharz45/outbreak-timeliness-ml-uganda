@@ -1,0 +1,22 @@
+{
+  "title": "Analysis code: Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda",
+  "upload_type": "software",
+  "description": "Python code that reproduces all results, tables and figures of the study 'Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000–2020'. The data are available separately on Figshare (https://doi.org/10.6084/m9.figshare.21792668.v1).",
+  "creators": [
+    {
+      "name": "Kiwalabye, Charles",
+      "affiliation": "Department of Computing, Faculty of Science and Technology, Victoria University, Kampala, Uganda",
+      "orcid": "0009-0000-9478-3509"
+    }
+  ],
+  "keywords": ["disease outbreaks", "7-1-7", "timeliness", "machine learning", "SHAP", "explainable artificial intelligence", "Uganda"],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.21792668.v1",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

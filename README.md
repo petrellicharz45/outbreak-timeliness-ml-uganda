@@ -1,5 +1,7 @@
 # Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda
 
+Author: Charles Kiwalabye, Department of Computing, Faculty of Science and Technology, Victoria University, Kampala, Uganda (ORCID [0009-0000-9478-3509](https://orcid.org/0009-0000-9478-3509)).
+
 Analysis code for: Kiwalabye C. *Explainable machine learning to predict delayed detection of infectious disease outbreaks in Uganda: a retrospective analysis of the national public health emergency compendium, 2000–2020.* (submitted to BMC Medical Informatics and Decision Making).
 
 ## Data
